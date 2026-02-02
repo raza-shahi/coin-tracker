@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1A1A1C;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    gap: 10px;
+}
+
+.searchBar {
+    width: 60%;
+}
+
+#search_bar {
+    padding: 10px 20px;
+    font-size: 16px;
+    width: 100%;
+    background-color: #2C2C2E;
+    color: white;
+    outline: none;
+    border: 1px solid white;
+}
+#search_bar:focus {
+  border-color: #4CAF50;
+}
+
+.btn {
+    width: 40%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+}
+
+.btn button {
+    padding: 10px 20px;
+    font-size: 16px;
+    width: 50%;
+    cursor: pointer;
+    border: 1px solid white;
+    background-color: #2C2C2E;
+    color: white;
+}
+.btn button:hover {
+  background-color: #3A3A3C;
+}
+
+.main {
+    padding: 20px 40px;
+}
+
+.main-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table-body td {
+    padding: 20px 0px;
+    border-bottom: 1px solid white;
+}
+.table-body tr:hover {
+  background-color: #2C2C2E;
+}
+
+/* responsive css */
+@media screen and (max-width:1024px) {
+    nav {
+        flex-direction: column;
+        padding: 10px 0px;
+    }
+
+    .searchBar {
+        width: 100%;
+    }
+    .btn {
+        width: 100%;
+    }
+    .btn button {
+        width: 100%;
+    }
+    .main {
+        padding: 10px 0px;
+    }
+}
